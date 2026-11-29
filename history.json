@@ -850,5 +850,17 @@
     "image": "images/2026-11-28.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-11-29",
+    "time": "14:29",
+    "topic": "Recent discoveries in biology",
+    "status": "failed",
+    "title": "New agent framework facilitates biological database retrieval and integration",
+    "source_url": "https://phys.org/news/2026-11-agent-framework-biological-database.html",
+    "post": "I recently read about a new agent framework designed to help researchers pull and integrate data across different biological databases. As a Biotechnology student at LPU, I know how frustrating it can be when research questions require jumping between multiple databases that all have different structures and interfaces.\n\nThis new development is a helpful step forward because it simplifies how we retrieve information, making the research process much more efficient. It reminds me of the challenges I faced while building MediScan AI, my own AI-based cancer detection app. During my time as a data analyst trainee, I learned that the quality of your insights depends entirely on how well you can manage and integrate your data sources.\n\n→ This framework automates the selection of suitable data sources.\n→ It standardizes access across varying query interfaces.\n\nI believe that simplifying data access is just as important as the AI models we build to analyze that data. How do you handle the challenge of integrating data from multiple sources in your own projects?\n\nSource: phys.org - https://phys.org/news/2026-11-agent-framework-biological-database.html\n\n#Biotechnology #Bioinformatics #DataScience #HealthcareAI",
+    "image": "images/2026-11-29.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
