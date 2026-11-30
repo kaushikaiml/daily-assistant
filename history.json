@@ -862,5 +862,17 @@
     "image": "images/2026-11-29.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-11-30",
+    "time": "15:38",
+    "topic": "Current AI",
+    "status": "failed",
+    "title": "Google DeepMind chief says AI models are now helping build better AI",
+    "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWlZuMmp6M1UtVmM3OEwzb3pvQkMxZ2FhNGFqaGp5LXIxS2Vod2FzZlZNaUR3QnpJMXBfaDBSWHNObzMzWHFHcUdtU0hyb3N6eTZRM0RiN2UzTGM3MHlDeFVEWkJvYzhFUElhcUp0Nk5xS2pVa29ac3A4NlhWRklFTjF2dTNEWm5QQTF0ZWNldkhJZ0dIOWNuRElsVjNPLTd2VXlOc0QyMmZoNU43ei1tR2U1dnBnTWJYTF9hOGhja0R5VmI4WkhQdFd3cndHR1RxV0pxTzZuUnhaWFE2QlVJTkIwbnc2c29RVTAtazln0gHzAUFVX3lxTFBCMEt2elg0S2VFXzZCV2d5ZHVXeHRERFp1enBhT0lzQnh4TG04cUE1ZUN3VHVUQkZ5eHhpTGhQU1VtdTZBb1VsdWdndDQ0Q0hoTFVaZ3A0X1p0V2tpeVVEMURPeFFTdk9zVVRFNGxOeERrQWZaMzhuMjk2bjJ6NS1UbEd2MUxlMlpVOS1fUWtaNE1ZdGlNOEV2VnFWOTRSMXBwVmlTdklRODJxdEpUNjk0OHFBOFBPZGh3bmtHaXY3YmxrUGxXLUYwRHdvbE1yTTBjTk91bWx1ZXhUaUZFMF9uX1RDZ1ZpRFFTV2VCcmVPYWJHNA?oc=5",
+    "post": "I recently read that Google DeepMind is now using AI models to help build better AI systems. As a Biotechnology student at LPU, this shift feels significant. It suggests we are moving toward a cycle where technology accelerates its own evolution.\n\nMy journey in this space has been driven by a simple curiosity about how data can impact health. During my time as a data analyst trainee and while building MediScan AI for cancer detection, I realized that the tools we use are just as important as the problems we try to solve.\n\n→ AI is now playing a role in its own development.\n→ Technology cycles are becoming faster and more autonomous.\n\nMy takeaway is that we should focus on understanding the underlying logic of these models rather than just using them. It is an exciting time to be exploring healthcare AI, but it also requires us to be more thoughtful about how we build these systems.\n\nHow do you see this shift toward self-improving AI affecting the future of healthcare research?\n\nSource: Business Standard\n\n#AI #Biotechnology #HealthcareAI #DataAnalytics",
+    "image": "images/2026-11-30.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
