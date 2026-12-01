@@ -874,5 +874,17 @@
     "image": "images/2026-11-30.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-01",
+    "time": "23:12",
+    "topic": "AI in healthcare",
+    "status": "failed",
+    "title": "FDA grants ‘Breakthrough Device’ status to Harrison.ai foundation model for drafting radiology reports",
+    "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUHhrcENFQy1Pd1pkV08wMDIyaERCMGc0VzVIbjFoUkh6SHppNmpUaC11bGFvSnFUaWFKNUx6blE0R1RDOERRNWVxck5GR0xULVdELUFLTEo2SVktNXJNRDlYbkE1QS1zbFc0cDJjOUJQOUw5VFhmdGRYalRHT01XVlJxOGJVbDBURDVMeHRyWEFhU01qbWJqR3Q2c3MyVENYSk02aGhxMDYxSWstZXpQdUxSaENvSWx1UXZDMk5yT2UzRGp3cmtrZGNnS2lxWnBuOXM3eDFPTmxTbHNqcUFNdWxtUzJwVVNY?oc=5",
+    "post": "I just read that the FDA granted 'Breakthrough Device' status to a new foundation model by Harrison.ai designed to draft radiology reports. As a biotechnology student at LPU with a deep interest in healthcare AI, this really caught my attention.\n\nMy journey building MediScan AI, an app for cancer detection, taught me that technology in medicine is most effective when it supports professionals rather than replacing them. Seeing regulatory bodies recognize AI tools in this way feels like a significant step forward for the industry.\n\n→ AI is gaining formal recognition in clinical workflows.\n→ Foundation models are becoming essential for processing complex medical data.\n→ Regulatory milestones help bridge the gap between innovation and patient care.\n\nMy experience as a data analyst trainee showed me how much clean, structured data matters. This news makes me optimistic about how we can refine diagnostic processes to be more accurate and efficient. I believe the future of healthcare lies in this type of human-AI collaboration.\n\nHow do you think AI tools will change the daily routine of radiologists in the coming years?\n\nSource: Radiology Business\n\n#HealthcareAI #Biotechnology #Radiology #DigitalHealth",
+    "image": "images/2026-12-01.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
