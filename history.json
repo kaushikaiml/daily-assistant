@@ -886,5 +886,17 @@
     "image": "images/2026-12-01.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-03",
+    "time": "04:28",
+    "topic": "Technology",
+    "status": "failed",
+    "title": "Oracle Kenya and Oracle Academy champion technology solutions for blood systems in Africa",
+    "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUTEzV2FoM1RkN0Z3bVo5Z1ZnWmVmZE9VSzJLUjhjVUtnamlLLXNVUENSakhfUGtJM2l6SzN2MGd2aDZuU1BUSmlOZExZUlh6ZFozdXNYNXMyRmtHaDZ3RUVRMS1pOUhUdFYzLWdNNFE1YmRFeHF4RXBOT052amJFMG5xeEZKeVlOLWlsM3RQRjlkdUt3aFotZUY0Z1YzRGV3YVFGNjNzYjNEd3I5SUR1dVVHNzBZY1psVjFvZUYtNA?oc=5",
+    "post": "I recently read about Oracle Kenya and Oracle Academy using technology to support blood systems in Africa, and it really caught my attention. As a B.Tech Biotechnology student at LPU with a deep interest in healthcare AI, seeing how digital tools can solve critical medical challenges is incredibly inspiring.\n\nMy own journey into this space started when I built MediScan AI, an app designed for cancer detection. During my time as a data analyst trainee, I learned that technology is only as good as the data and the systems supporting it.\n\n→ Technology can improve the efficiency of essential medical services.\n→ AI and data tools are vital for modern healthcare infrastructure.\n\nI believe that the most impactful healthcare innovations happen when we focus on solving real-world problems rather than just building complex models. It is amazing to see large-scale efforts making a tangible difference in patient outcomes.\n\nHow do you think we can better integrate AI into healthcare systems in developing regions?\n\nSource: Oracle Blogs\n\n#HealthcareAI #Biotechnology #HealthTech #Innovation",
+    "image": "images/2026-12-03.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
