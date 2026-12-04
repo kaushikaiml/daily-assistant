@@ -898,5 +898,17 @@
     "image": "images/2026-12-03.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-04",
+    "time": "07:43",
+    "topic": "Recent discoveries in biology",
+    "status": "failed",
+    "title": "Free tool uses clues from evolution to check AI predictions of protein shapes",
+    "source_url": "https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html",
+    "post": "I just read about a new tool called CoEVFold that helps verify AI predictions of protein shapes. As a B.Tech Biotechnology student at LPU, I find this fascinating because understanding protein structures is key to how cells function. AI models like AlphaFold are powerful, but they often act like a black box. This new toolkit uses evolutionary data to act as a fact-checker, which makes the results much more reliable for researchers.\n\n→ CoEVFold helps bridge the gap between AI predictions and biological reality.\n→ It uses evolutionary clues to validate the shapes predicted by AI.\n→ This adds a layer of transparency to complex computational biology.\n\nHaving built MediScan AI for cancer detection, I know how important it is to trust the output of an algorithm. My takeaway is that we need more tools that show their work rather than just giving us an answer. It makes the technology feel much more grounded in science. How do you think we can better build trust in AI-driven healthcare tools?\n\nSource: phys.org - https://phys.org/news/2026-12-free-tool-clues-evolution-ai.html\n\n#Biotechnology #AI #HealthcareAI #Bioinformatics",
+    "image": "images/2026-12-04.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
