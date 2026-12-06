@@ -922,5 +922,17 @@
     "image": "",
     "linkedin_url": "",
     "reason": "Fact-check failed: The source text does not mention the author's name, Mohit, nor his student status at LPU, his previous internship, or his specific app MediScan AI."
+  },
+  {
+    "date": "2026-12-06",
+    "time": "14:36",
+    "topic": "Recent discoveries in biology",
+    "status": "failed",
+    "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+    "source_url": "https://www.nature.com/articles/d41586-026-03994-0",
+    "post": "I just read that OpenAI used AI to solve the generalized Poincaré conjecture, a problem that has challenged mathematicians for over a century. As a biotechnology student at LPU interested in healthcare AI, I find it fascinating to see how these models are pushing boundaries in fields as complex as topology.\n\n→ AI models can now construct infinite distinct 4D spaces.\n→ These findings rely on complex calculations like Khovanov homology.\n→ The results are currently being reviewed by the mathematical community.\n\nBuilding my own app, MediScan AI, taught me that AI is a powerful tool for pattern recognition, but seeing it tackle fundamental mathematical questions is on another level. It is a reminder that we are only just beginning to understand the full potential of these systems. While the proof still needs independent verification, the progress is undeniable. It makes me wonder how much faster scientific discovery will move when AI becomes a standard partner in academic research.\n\nDo you think AI will eventually replace the need for traditional mathematical proofs, or will it always require human oversight to verify the results?\n\nSource: nature.com - https://www.nature.com/articles/d41586-026-03994-0\n\n#ArtificialIntelligence #Mathematics #Research #Biotech #Innovation",
+    "image": "images/2026-12-06.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
