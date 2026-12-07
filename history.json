@@ -934,5 +934,17 @@
     "image": "images/2026-12-06.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-07",
+    "time": "15:38",
+    "topic": "Current AI",
+    "status": "failed",
+    "title": "Montreal healthcare network demonstrates measurable benefits of artificial intelligence",
+    "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVlowUndiZ2xZSTBvaXI2MmFyeDZKUk15ZjJpV3FMemJvSTBIczdtYlFCNnBjVVFTUWtheGdES3VTWldTNHhNSFNuUGZaNnV5WENzOHZPX3VaVjBXbEFoRW1iVGpoM3JuSnNEZFBIdUhLUmg1dVlmS1ZDeFJ3akUyUXhvOWtHbXJ2eHluMWc2TkQ2ZHBUalVpblVWOF9KQS1zSld6RVZMM2pvVzYyelRQZUZCdW55b1kx?oc=5",
+    "post": "I recently came across a report about a healthcare network in Montreal seeing real, measurable benefits from using artificial intelligence. It is encouraging to see AI moving past the hype and actually making a difference in hospital settings.\n\nReading about this reminded me why I am so interested in this field. Seeing technology integrate into patient care in a practical way is exactly where I hope to see more progress.\n\n→ AI is showing tangible results in hospital networks today.\n→ Practical implementation is key to improving healthcare outcomes.\n→ Evidence-based AI adoption helps build trust in medical systems.\n\nMy takeaway is that for AI to be truly useful in healthcare, we need to focus on these measurable improvements rather than just the potential. It is about solving real problems for patients and doctors.\n\nWhat is one area of healthcare where you think AI is currently making the most meaningful impact?\n\nSource: www.hospitalnews.com\n\n#HealthcareAI #ArtificialIntelligence #HealthTech #DigitalHealth",
+    "image": "images/2026-12-07.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
