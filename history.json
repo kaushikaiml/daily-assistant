@@ -946,5 +946,17 @@
     "image": "images/2026-12-07.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-08",
+    "time": "17:31",
+    "topic": "AI in healthcare",
+    "status": "failed",
+    "title": "FDA taps ECRI to monitor real-world performance of AI-enabled medical devices",
+    "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbkY1cEpxR3dYZlhFU2MxNTRsZGFUaXdHSU9iOFZoWDlBV0N1ZTFiM1FzS3phVF9HVWlzV1haS0lBbWFnWnJSa2pGQzhwMXBDN2xHLWRCeGZxdlRJNUlnT3VIay05bnZoVjVhYmw5YWpQTzZrUkd1QnRkYlk5SExPNms3UTZkY1RBWGZudEQwdjdaenNINUVkREo1LUg4MUN4dlZybmRhLXBEY2FlaHhCZ1N0WmViSVcteElZ?oc=5",
+    "post": "I just read that the FDA is partnering with ECRI to keep a closer eye on how AI medical devices perform in real-world settings. As a student interested in healthcare AI, this feels like a necessary step toward building actual trust in these technologies.\n\nIt is one thing to develop an algorithm in a lab, but it is another to see how it functions when it is out in the field. Monitoring these tools consistently helps ensure they remain safe and effective for patients over time.\n\n→ Real-world monitoring is vital for AI medical device safety.\n→ The FDA is prioritizing long-term performance oversight.\n→ Collaboration is key to improving healthcare technology standards.\n\nMy takeaway is that we need to focus as much on the maintenance of AI tools as we do on their initial creation. It is not just about the launch; it is about how the system evolves and stays accurate. \n\nHow do you think we can best balance rapid AI innovation with the need for such rigorous safety oversight?\n\nSource: Today's Medical Developments\n\n#HealthcareAI #DigitalHealth #FDA #MedicalDevices",
+    "image": "images/2026-12-08.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
