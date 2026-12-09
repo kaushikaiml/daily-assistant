@@ -958,5 +958,17 @@
     "image": "images/2026-12-08.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-09",
+    "time": "18:36",
+    "topic": "Biotechnology",
+    "status": "failed",
+    "title": "STAT+: The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
+    "source_url": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/?utm_campaign=rss",
+    "post": "I have been thinking a lot about the future of healthcare AI lately. As a Biotechnology student at LPU, I have always been fascinated by how technology can improve patient outcomes, which is why I built MediScan AI to help with cancer detection. \n\nRecently, I read that the FDA is officially ramping up its regulation of AI-powered medical devices. They have even appointed a new deputy commissioner of technology to oversee these efforts. It is a reminder that while AI is incredibly powerful, it is meant to support our experts, not replace them. \n\n→ The FDA is actively integrating internal AI tools.\n→ Leadership is prioritizing rigorous scientific standards for new tech.\n→ Technology is a tool for support rather than a magic bullet.\n\nMy takeaway is that for AI to truly help patients, it needs to be backed by solid regulation and human expertise. I learned this balance during my time as a data analyst trainee. What do you think is the biggest challenge for AI in healthcare right now?\n\nSource: STAT - https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/?utm_campaign=rss\n\n#Biotechnology #HealthTech #AIinHealthcare #FDA",
+    "image": "images/2026-12-09.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
