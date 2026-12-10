@@ -970,5 +970,17 @@
     "image": "images/2026-12-09.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-10",
+    "time": "21:07",
+    "topic": "Technology",
+    "status": "failed",
+    "title": "",
+    "source_url": "",
+    "post": "",
+    "image": "",
+    "linkedin_url": "",
+    "reason": "Gemini failed on all models: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the late"
   }
 ]
