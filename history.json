@@ -982,5 +982,17 @@
     "image": "",
     "linkedin_url": "",
     "reason": "Gemini failed on all models: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the late"
+  },
+  {
+    "date": "2026-12-11",
+    "time": "22:16",
+    "topic": "Recent discoveries in biology",
+    "status": "failed",
+    "title": "Mini-mRNA made without enzymes could simplify manufacturing for personalized cancer vaccines",
+    "source_url": "https://phys.org/news/2026-12-mini-mrna-enzymes-personalized-cancer.html",
+    "post": "I recently read about researchers at McGill University developing synthetic mini-mRNA that can be produced without enzymes. As a B.Tech Biotechnology student at LPU, this caught my attention because of its potential to simplify how we manufacture personalized cancer vaccines.\n\nMy interest in healthcare AI led me to build MediScan AI, an app focused on cancer detection. Seeing how advancements in biology and technology intersect is always fascinating. During my time as a data analyst trainee, I learned that data is only as good as the processes behind it, and this new method seems like a significant step toward making RNA therapies more accessible.\n\n→ Synthetic mini-mRNA can be made without using enzymes.\n→ This approach could simplify the production of personalized cancer vaccines.\n→ It offers a new path for developing various RNA-based therapies.\n\nI believe that reducing the complexity of manufacturing is just as important as the initial discovery itself. How do you think we can better bridge the gap between lab-based biological breakthroughs and large-scale clinical application?\n\nSource: phys.org - https://phys.org/news/2026-12-mini-mrna-enzymes-personalized-cancer.html\n\n#Biotechnology #CancerResearch #HealthcareAI #mRNA #LPU",
+    "image": "images/2026-12-11.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
