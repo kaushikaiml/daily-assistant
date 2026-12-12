@@ -994,5 +994,17 @@
     "image": "images/2026-12-11.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-12",
+    "time": "21:17",
+    "topic": "AI meets biotech",
+    "status": "failed",
+    "title": "Google DeepMind launches AI model to map cellular signalling networks",
+    "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFY2NnctaG4zel9PVzFRWnhtN1RkbUZXMVJZQm5UWjlOeUlsa0ZaazE5b2l3QzhTa2ZLaHp1TEZNcUZUUnAwRjRaMHFWS1l6RTg1cEVNeHBXT09xenItREptamxUREdyZHNPZmtieHU3c1cwTEZUQW1qc2FySWtWNU9YeVNJbjc3Z1lSZVM1bVk3dmMza3diWHJLQmFaRDE0ZnV4LWpyMDlwSW85VDhXakc5eElzcU4yY2syWVRYZlB2c09YYmZWZm5XMlJEbFI2UUVlR20tWWJUczDSAeABQVVfeXFMTjVkQkM1UWltMVUtUkNhd2hfTXZwLXg1SjdPTTIxRWExcWpOdG9JS0RUMHRGY3QweXZsQ0NWTjA1TGlwbVpYdUpfNk1vTEpzZUZCMlFEdExoR2FOLUJBeDlMUWZmZVJad0g5UVN4UkJPdVZYaU1lcUp1bXFjZGUyejAxZjdUdlp4OW9wRUxmUHhLZkxOVzNHUHAxaUoxN2FzUFYyaEFISEw5Tm5NQ1dJUEc2bDZOYmZnWmEyaDEzUkdxNHp2MWFaTkpnZ3RrY2FheTI5TTJKb0Nic0ViN3hRRDc?oc=5",
+    "post": "I have always been fascinated by the intersection of biology and technology. As a B.Tech Biotechnology student at LPU, seeing how AI can solve complex medical challenges is what keeps me motivated.\n\nToday, I read that Google DeepMind has launched a new AI model designed to map cellular signalling networks. This is a significant step forward for the field.\n\n→ AI is helping us understand biological processes at a deeper level.\n→ Mapping cellular networks could eventually improve how we approach disease treatment.\n→ Tools like this complement the work I started when building my own project, MediScan AI.\n\nMy experience as a data analyst trainee taught me that data is only as useful as the insights we derive from it. Seeing these large-scale models in action makes me realize that we are just scratching the surface of what is possible in healthcare. I believe the future of medicine lies in these collaborative efforts between biology and computer science.\n\nHow do you think AI will change the way we study cell biology in the next few years?\n\nSource: ET Enterprise AI\n\n#Biotech #HealthcareAI #DeepMind #LPU #DigitalHealth",
+    "image": "images/2026-12-12.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
