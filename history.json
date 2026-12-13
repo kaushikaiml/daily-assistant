@@ -1006,5 +1006,17 @@
     "image": "images/2026-12-12.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-13",
+    "time": "20:12",
+    "topic": "Recent discoveries in biology",
+    "status": "failed",
+    "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5SUk1TWJPT0pqaEpaNmdsTTZXZUVNekQ4UjZIMFlEMXZQV25jZHljVGVyYk4yQkhVc3lJT2MwNk5jV0Rhc0xPa29mODlRTTk0YXRjbzJWdjd4c0s4aFk5VzdsVEtIR0pMbDdGYWE2VQ?oc=5",
+    "post": "I just read that scientists finally cracked the secret recipe for a lifesaving cancer drug. As a biotechnology student at LPU, seeing how biology and chemistry align to create new treatments is incredibly motivating. It reminds me why I started building MediScan AI, my app for cancer detection.\n\nMy journey as a data analyst trainee taught me that data is only as good as the biological insights behind it. When we combine research with technology, we get closer to solving real health challenges.\n\n→ Understanding molecular structures is key to drug discovery.\n→ Technology acts as a bridge for faster medical breakthroughs.\n\nMy takeaway is that the most impactful healthcare AI tools are those built on a deep foundation of biological science. It is not just about the code; it is about understanding the problem at a cellular level.\n\nHow do you think AI will change the way we approach drug discovery in the next few years?\n\nSource: Science Daily\n\n#Biotechnology #HealthcareAI #CancerResearch #LPU",
+    "image": "images/2026-12-13.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
