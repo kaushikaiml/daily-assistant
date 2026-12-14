@@ -1018,5 +1018,17 @@
     "image": "images/2026-12-13.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-14",
+    "time": "21:28",
+    "topic": "Current AI",
+    "status": "failed",
+    "title": "Artificial intelligence in male reproductive medicine: applications in semen analysis, sperm selection, and sperm retrieval—a structured narrative review",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FeUxyeXdma19GNmxON0VrS3hIeUV3eUxjeTlBU3N5bEtLTGgtUnM5cVZXWWRBUjZDVEd6WFRrRExxVG5zS1YxeDNGTExHVHJ2dGVMbXplZHhuTmxZZXFR?oc=5",
+    "post": "I recently read a narrative review in Nature about how artificial intelligence is being applied to male reproductive medicine. As a B.Tech Biotechnology student at LPU with a strong interest in healthcare AI, this intersection of biology and technology really fascinates me.\n\nMy experience building MediScan AI, an app for cancer detection, taught me that AI is most effective when it simplifies complex diagnostic tasks. Seeing these same principles applied to semen analysis and sperm selection shows how much potential there is to improve clinical outcomes.\n\n→ AI is helping automate semen analysis for better accuracy.\n→ New algorithms are assisting in the selection and retrieval of sperm.\n→ Technology is bridging the gap between laboratory research and clinical practice.\n\nIn my view, the most important takeaway is that AI should serve as a tool to support specialists rather than replace them. It is about enhancing precision in sensitive medical procedures.\n\nWhat are your thoughts on how AI will reshape the future of reproductive healthcare?\n\nSource: Nature\n\n#Biotechnology #HealthcareAI #ArtificialIntelligence #MedicalTechnology",
+    "image": "images/2026-12-14.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
