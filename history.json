@@ -1030,5 +1030,17 @@
     "image": "images/2026-12-14.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-16",
+    "time": "02:05",
+    "topic": "Biotechnology",
+    "status": "skipped",
+    "title": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test",
+    "source_url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
+    "post": "",
+    "image": "",
+    "linkedin_url": "",
+    "reason": "Fact-check failed: The post claims the user is a B.Tech Biotechnology student at LPU who built MediScan AI, but the source text does not mention the user's background or projects."
   }
 ]
