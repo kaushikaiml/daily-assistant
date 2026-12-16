@@ -1042,5 +1042,17 @@
     "image": "",
     "linkedin_url": "",
     "reason": "Fact-check failed: The post claims the user is a B.Tech Biotechnology student at LPU who built MediScan AI, but the source text does not mention the user's background or projects."
+  },
+  {
+    "date": "2026-12-16",
+    "time": "18:10",
+    "topic": "Biotechnology",
+    "status": "failed",
+    "title": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
+    "source_url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
+    "post": "I have always believed that the future of healthcare lies at the intersection of data and biology. As a B.Tech Biotechnology student at LPU with a deep interest in healthcare AI, I have been following how the industry is evolving. Recently, I read about GSK striking a deal with Onyx Bio to access detailed data on immune responses. \n\nThis move highlights a simple truth: high-quality data is the real fuel for AI models. My own experience building MediScan AI, an app for cancer detection, taught me that the accuracy of any model is entirely dependent on the quality of information it is trained on. \n\n→ Pharma companies are prioritizing data on immune responses and DNA sequences. \n→ AI is being used to model how the immune system changes over time. \n→ Data access is becoming as valuable as the technology itself. \n\nI believe that as we move forward, the ability to interpret these complex biological datasets will be the most critical skill for us. How do you think data privacy will shape the future of these AI partnerships?\n\nSource: statnews.com - https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss\n\n#Biotechnology #HealthTech #ArtificialIntelligence #DataScience",
+    "image": "images/2026-12-16.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
