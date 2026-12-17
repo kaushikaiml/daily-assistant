@@ -1054,5 +1054,17 @@
     "image": "images/2026-12-16.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-17",
+    "time": "13:00",
+    "topic": "Technology",
+    "status": "failed",
+    "title": "New acoustic technology detects cancer and other serious diseases",
+    "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNC1saHdhMVJNN21WTVNXWV82UFJza3RLd3lQTVJKRV81NlZOUDljU0ctMnNRNkdVUEd4a1l5X2xVWGl1ZGVicHZfNVRRNXE4YzZSYzFjdXA5emt2Y3Fka25SQW5QYmZVMGFiUkdTcVk0LXo2ZDNGOVVFQm5US3JZS25HUkUwM09Ga21Hczd5UVBlaGE1UHByVzJoM0N0N2xDYVp0TDdQdjk1eXNFbDlCYmZmNA?oc=5",
+    "post": "I recently read about new acoustic technology that can detect cancer and other serious diseases. As a B.Tech Biotechnology student at LPU, this intersection of health and tech really caught my attention.\n\nMy interest in healthcare AI led me to build MediScan AI, an app designed for cancer detection. Seeing new methods emerge in this field makes me realize how much potential there is for technology to improve patient outcomes. During my time as a data analyst trainee, I learned that the quality of data is just as important as the model itself when it comes to medical diagnostics.\n\n→ Acoustic technology offers a non-invasive way to identify serious health conditions.\n→ Combining biotechnology with artificial intelligence is essential for future medical breakthroughs.\n→ Data analysis skills are vital for building reliable healthcare applications.\n\nI believe the most important part of developing these tools is ensuring they are both accurate and accessible. How do you think acoustic sensing will change the future of diagnostic screening?\n\nSource: News-Medical\n\n#Biotechnology #HealthcareAI #MedicalTechnology #HealthTech",
+    "image": "images/2026-12-17.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
