@@ -1066,5 +1066,17 @@
     "image": "images/2026-12-17.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-18",
+    "time": "12:23",
+    "topic": "Recent discoveries in biology",
+    "status": "failed",
+    "title": "Anthropic offers $100m in grants to test AI-generated biology",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5",
+    "post": "I just read that Anthropic is offering $100 million in grants to test AI-generated biology. As a B.Tech Biotechnology student at LPU, this news feels incredibly relevant to where my interests are heading.\n\nMy journey has been a mix of building MediScan AI, a cancer detection app, and working as a data analyst trainee. These experiences have shown me how much potential lies at the intersection of data and healthcare.\n\nHere is what I am thinking about this development:\n\n→ AI is moving from simple analysis to active biological discovery.\n→ Large-scale funding will likely accelerate how we validate AI research.\n→ Healthcare AI is becoming more about rigorous testing than just theory.\n\nMy takeaway is that we need to be as focused on the safety and verification of these models as we are on their speed. It is one thing to generate biological data, but another to ensure it works reliably in a clinical setting.\n\nHow do you think these new grants will change the way we approach AI in biology?\n\nSource: BBC\n\n#Biotechnology #ArtificialIntelligence #HealthcareAI #LPU",
+    "image": "images/2026-12-18.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
