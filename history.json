@@ -1078,5 +1078,17 @@
     "image": "images/2026-12-18.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-19",
+    "time": "12:08",
+    "topic": "AI meets biotech",
+    "status": "failed",
+    "title": "Anthropic unveils 270 Claude biology conjectures and offers up to $100 million in funding",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sNUZETFpzeVFWRUdpR21MTzJKNGNlXzVKSHhYRDJlQ3VXZ3BTdXJKYlQ0d3hxc1VHU2hEdlpiMEE3NUYtQmkyTWpvZlpGTTVwYWtZTw?oc=5",
+    "post": "I have always been fascinated by how technology can bridge the gap in healthcare. As a B.Tech Biotechnology student at LPU, seeing the intersection of biology and AI is truly exciting. Recently, Anthropic announced 270 biology conjectures and a significant funding commitment to support research in this field. \n\nThis development feels like a meaningful step forward for students like me who are interested in healthcare AI. During my time building MediScan AI and working as a data analyst trainee, I learned that data is only as good as the questions we ask it. \n\n→ AI is becoming a vital tool for biological research.\n→ Funding is increasingly supporting complex, tech-driven medical breakthroughs.\n\nMy honest takeaway is that while AI provides the tools, our understanding of biology remains the most critical component for success. We need to focus on how these models translate into real-world patient outcomes rather than just focusing on the tech itself. \n\nHow do you think these new AI-driven biology conjectures will impact the future of medical research?\n\nSource: DongA Science\n\n#Biotechnology #HealthcareAI #ArtificialIntelligence #LPU",
+    "image": "images/2026-12-19.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
