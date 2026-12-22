@@ -1114,5 +1114,17 @@
     "image": "images/2026-12-21.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-22",
+    "time": "13:13",
+    "topic": "AI in healthcare",
+    "status": "failed",
+    "title": "Nvidia Partners With Israel’s Largest Hospital to Build AI Center in Sderot to Study Trauma, Predict Disease",
+    "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQclhveXhmWG05MUg1T2I0a1NmOFF5NXRpLW16dlhQM2E0TWl4MHRxME92aVlPMHQ5TGRXOWZHcWtWMUZ2bjJ0aXBTSWRjdEg1SFJLS09TQ0s0OExsMXY2b1lPNTZudnlsU0x6MGlWakZSQXZGMlNyeldpZVJiMVlVZ25PanhPVUdENjE3UWRwNWVWSV9lM29SbXdtT1p1QnRXeDJZYWZJbWExYjRyY0xucFBkWmNBanZnaWlzRnA2a1BfRWVPcVE1d0lBWQ?oc=5",
+    "post": "Seeing big tech companies invest in dedicated medical AI research centers reminds me why I started exploring this field. As a biotechnology student at LPU, I have always been fascinated by how we can bridge the gap between complex biological data and patient care. Recently, I read that Nvidia is partnering with Israel’s largest hospital to build an AI center focused on trauma study and disease prediction.\n\nThis development highlights the practical potential of AI in clinical settings. During my time building MediScan AI for cancer detection and my internship as a data analyst trainee, I learned that the real power of these tools lies in their ability to assist medical professionals with accurate, data-driven insights.\n\n→ AI centers can significantly improve trauma care outcomes.\n→ Predictive modeling is essential for early disease intervention.\n→ Data analysis is the backbone of modern healthcare innovation.\n\nI believe the future of healthcare depends on how well we integrate these technical solutions into hospitals. How do you see AI changing the way we handle emergency trauma care?\n\nSource: Algemeiner.com\n\n#HealthcareAI #Biotech #DataAnalytics #MedicalInnovation",
+    "image": "images/2026-12-22.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
