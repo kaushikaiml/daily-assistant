@@ -1126,5 +1126,17 @@
     "image": "images/2026-12-22.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-23",
+    "time": "13:01",
+    "topic": "Biotechnology",
+    "status": "failed",
+    "title": "Type 1 Diabetes Gene Therapy Given to First Patient Aims to Make Thigh Muscle Absorb More Sugar",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KRjduX29KV0J5V3NQak9LLUQxemxwby1lMFdfOE44UldueDktVDA5SDQxLXJpY000WWVqYzRSX3QyMVhVS3BsVVo0X1YzSE95NUtPRkFLRm9Ua2h1UG85bDZjcXVIbEdrbUc3bWVQQnhoTHhjV3VfNEpqNFdGTTA?oc=5",
+    "post": "I recently read about the first patient receiving gene therapy for Type 1 Diabetes, which aims to help thigh muscles absorb sugar more effectively. As a Biotechnology student at LPU, seeing how gene therapy can target specific physiological functions is truly fascinating. My interest in healthcare AI led me to build MediScan AI for cancer detection, and my time as a data analyst trainee taught me how much data shapes these medical breakthroughs. \n\n→ Gene therapy is evolving to improve metabolic function directly.\n→ Targeted treatment could change how we manage chronic conditions.\n→ Data analysis is essential for understanding clinical outcomes.\n\nI believe the intersection of biotechnology and AI is where the most meaningful progress happens. It is incredible to see research moving from theory into actual patient care. The complexity of these therapies shows we still have so much to learn, but the potential is clear. \n\nWhat are your thoughts on the future of gene therapy for chronic diseases?\n\nSource: Medical Daily\n\n#Biotechnology #GeneTherapy #HealthcareAI #DiabetesResearch",
+    "image": "images/2026-12-23.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
