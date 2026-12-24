@@ -1138,5 +1138,17 @@
     "image": "images/2026-12-23.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-24",
+    "time": "13:08",
+    "topic": "Technology",
+    "status": "failed",
+    "title": "Detection Technology buys remaining stake in DT Imaging",
+    "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXRhc0NXajRYN1BHbEdqRFZ3N0FrTkVzN2FNR1gxaExoSEZETklObUJGRUVsRjJ5RkJJWjRGRl9XLWFpR3JneHlnb2dNVzZsbU9pUUxCa09yRmY5S09aR0ZoTEVRTWhyNUxnam9vV2ZCYjdrLTUySmdxS2MzVV8wUkRYLTBMZncyamJ0bmlrTTNfQkFGYWp4RmhtUEFSUmF3SEJCS3ZmM2JILUV4VEE4R045OW5ha1BRSGVBMmhkdnNqQQ?oc=5",
+    "post": "I have been following how imaging technology is evolving recently, especially with the news that Detection Technology has acquired the remaining stake in DT Imaging. As a biotechnology student at LPU, I find these industry shifts fascinating because they often influence the tools we use in healthcare diagnostics.\n\nMy interest in healthcare AI led me to build MediScan AI, an app focused on cancer detection. While working on that project and during my time as a data analyst trainee, I realized how critical high-quality imaging data is for building reliable models. \n\n→ Industry consolidation often accelerates the development of advanced diagnostic hardware.\n→ Better imaging technology directly improves the performance of AI detection tools.\n\nIn my experience, the synergy between hardware quality and software intelligence is where the real progress happens. Seeing companies invest fully in their imaging divisions suggests we are moving toward more precise diagnostic capabilities. \n\nHow do you think these types of acquisitions will impact the future of AI-driven cancer detection?\n\nSource: AuntMinnie\n\n#HealthcareAI #Biotechnology #MedicalImaging #HealthTech",
+    "image": "images/2026-12-24.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
