@@ -1150,5 +1150,17 @@
     "image": "images/2026-12-24.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-25",
+    "time": "13:20",
+    "topic": "Recent discoveries in biology",
+    "status": "failed",
+    "title": "Claude Conjectures explained: Anthropic's 270 AI biology conjectures, the grants of up to $100 million, and the scientists pushing back",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWlvd2xLV0Z2ZFhMb2hMNzBnRkRWMHJlRFo0UzZmbXFON3o1ekVsY3pTb3dETXdrQ2JWTlIwYVRJSnFqYnhjaWxxQlhLVWdKVDZlbzZ4b3NfRkVQY2V0SjFjNlp1cnBFcFk2LW9zYlRKSmtfclZrRFJMVnk1RkU3aFlRbmZ3LXA5VE9MSlVRZy1sbmxNUFBHM0FJQQ?oc=5",
+    "post": "I have been thinking a lot about the intersection of biology and technology lately. As a Biotechnology student at LPU, seeing how AI is being applied to complex biological questions really catches my attention.\n\nI recently read about Anthropic releasing 270 AI biology conjectures. It is fascinating to see such significant grants being offered to explore these ideas, even while some scientists express reservations about the approach.\n\nMy journey into this space started with building MediScan AI, an app for cancer detection, and continued through my time as a data analyst trainee. These experiences taught me that while AI is a powerful tool, it needs to be grounded in solid biological understanding.\n\n→ AI is opening new doors for biological research.\n→ Significant funding is driving interest in these conjectures.\n→ Expert debate remains essential for scientific progress.\n\nI believe the most effective solutions come when we balance computational power with rigorous scientific validation. How do you see the role of AI evolving in biological discovery over the next few years?\n\nSource: OpenTools\n\n#Biotechnology #HealthcareAI #ArtificialIntelligence #Biology",
+    "image": "images/2026-12-25.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
