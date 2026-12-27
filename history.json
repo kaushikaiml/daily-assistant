@@ -1162,5 +1162,17 @@
     "image": "images/2026-12-25.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-27",
+    "time": "13:00",
+    "topic": "Recent discoveries in biology",
+    "status": "failed",
+    "title": "Harvard Researchers Challenge Anthropic AI Biology Discoveries",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aLVpNSUQ0Tjl2R3p2RDhXNW9yM0huVUVvMXk1Um91NTNOV0lWeVExYlZSZTA1N0VXcV84NHJCWDlVazc5MlJNbEpGc2VmM0k5OXYxNXRaalhnSzJLc1ZSNkctREtEQTJqb2hiY0Z6U3BLTWZ2bFE?oc=5",
+    "post": "I recently came across news that Harvard researchers are challenging some AI-driven biology discoveries. As a B.Tech Biotechnology student at LPU, this caught my attention immediately.\n\nBuilding MediScan AI, my app for cancer detection, taught me how complex it is to rely on technology for medical insights. My time as a data analyst trainee further showed me that data quality and validation are everything in this field.\n\n→ AI models can sometimes produce results that need rigorous human verification.\n→ Scientific progress requires constant questioning, even when using advanced technology.\n→ Biology and AI integration is still a work in progress.\n\nMy takeaway is that we should treat AI as a tool for support rather than an final authority in healthcare. We must always verify findings before drawing conclusions, especially when human health is involved.\n\nHow do you think we can better bridge the gap between AI predictions and biological accuracy? 💡\n\nSource: Peradaban.id\n\n#Biotechnology #AIinHealthcare #DataAnalysis #AcademicResearch",
+    "image": "images/2026-12-27.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
