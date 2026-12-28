@@ -1174,5 +1174,17 @@
     "image": "images/2026-12-27.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-28",
+    "time": "13:59",
+    "topic": "Current AI",
+    "status": "failed",
+    "title": "Teach the Pause, Not Only the Prompt: Sequencing Artificial Intelligence to Protect Clinical Reasoning in Medical Education",
+    "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcTJCTDU1V3F4VVB2YjhLT0loS3BTVVBHMUVyUmoxOER4SDVEZXhKeXpfQV8yYkxuRXk2bGVXa05OMWYtS2otWG5YdDNlWDlObVJsUElWcVA1TmppT19tdXpqM2paajZ2Qm16TkVYNUJBdS1GYkVmaElfQjVSZzJMRmRIbkRSWnJHWkFaM2I2ZkFqTjhHQ2lOOEEtQlVTSnJtMllwa01xYVFYR0tib3VWeFRTcFA5X1lUVHI5VF9EaWg1WmR1VjFreFdPUG1ERUpNb2hGSnE3by1HeVJ1aEdTY3R6RkdsTU5vT21WX0h4UFpKUQ?oc=5",
+    "post": "I recently read an article titled 'Teach the Pause, Not Only the Prompt' and it really resonated with my journey in biotechnology. As a student at LPU, I have been exploring how AI can assist in healthcare, especially after building my own cancer detection app, MediScan AI.\n\nThe article highlights a crucial balance: while we are excited about AI integration, we must protect clinical reasoning in medical education. It is easy to rely on tools for answers, but the real skill lies in knowing when to pause and think critically before acting on an AI suggestion.\n\nMy experience as a data analyst trainee taught me that data is only as good as the interpretation behind it. Here is what I am learning:\n\n→ AI should support clinical thinking, not replace the human decision-making process.\n→ Mastering the 'pause' is just as important as mastering the prompt.\n\nI believe the future of healthcare AI depends on this balance. How do you ensure you stay in control of your work when using AI tools?\n\nSource: Cureus\n\n#HealthcareAI #MedicalEducation #Biotechnology #ClinicalReasoning",
+    "image": "images/2026-12-28.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
