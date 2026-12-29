@@ -1186,5 +1186,17 @@
     "image": "images/2026-12-28.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-29",
+    "time": "14:06",
+    "topic": "AI in healthcare",
+    "status": "failed",
+    "title": "2MM: AI Roundup- AI Personalizes Iron Doses, Chest X-Rays Predict Fractures, Health Care Lags in AI Use, and Newborn Screens Flag Growth Restriction [December 28th, 2026]",
+    "source_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOZGExUTZpUTJRR09ab2NTcVN4bDlNUXZvcHBRS3FvTTdwZmpuNG0yalV2dENyckwyOHhsZlFqOWduTnB4M1V6SVlodkctSHc5S0ZGZnZWeU5tMU1VbDI4Smt2T1E4OXFsS0pCOHlkOUNJTFN6TDZlREdHTEhCdXJtZVRmYjNtcEV1TzhoMXZOLS0wNmJhUVpjSTFsd1psR3JDQXJPV210Y0pMMTJ0dTNIWURTajJ4ajMzZGpRMkhXcl9NZUZkZnBwWGRnMzRPeENmb0tST09PamxIbW1ScVlJcTJ3bGtCck1JTXAydjdENENVZlFVZTQ1Q1c4QWMtcGtybWpHaWM5NmFHQ0lnMi1fcHNYVjhjUGRSTWEzTlZ5NUY?oc=5",
+    "post": "I have been following developments in medical technology closely, and a recent update caught my attention regarding how AI is being applied in clinical settings. It is interesting to see how technology is moving beyond simple diagnostics into more personalized patient care.\n\nHere are a few things that stood out to me from the latest reports:\n\n→ AI is helping to personalize iron dosage for patients.\n→ Chest X-rays are now being used to predict potential fractures.\n→ Newborn screening tools are effectively flagging growth restriction issues.\n\nWhile these advancements are promising, it is clear that the healthcare sector still lags in widespread AI adoption. In my own studies as a B.Tech Biotechnology student at LPU, I have explored projects like MediScan AI and completed a data analyst trainee internship. These experiences taught me that building the tool is only half the battle; integrating it into real-world healthcare workflows is where the true challenge lies. I believe we need more focus on practical implementation to see real change. How do you think we can bridge the gap between AI research and everyday clinical use?\n\nSource: 2 Minute Medicine\n\n#HealthcareAI #Biotechnology #HealthTech #MedicalAI",
+    "image": "images/2026-12-29.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
