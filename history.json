@@ -1198,5 +1198,17 @@
     "image": "images/2026-12-29.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-30",
+    "time": "13:40",
+    "topic": "Biotechnology",
+    "status": "failed",
+    "title": "The first in-body CRISPR treatment is expected to be approved soon",
+    "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdXJjUTVyV3dSR3h1a0JtaE8tOTVBTHlQRkVheG1KZjc1ZFQyY0dPdl85M0tsNllETjZSd1pQYVJzNXM5anVtUDRjMnBtY1FuM1ZqUWprU0UzZUVINDJvTWFMakNEVXU5OEo3dGZQSFJqc05TRGxZc2ZzMEJUOF9kMEdMMk1xeEhaZlJCUkRCWUNEZjVSVUJBa1VsUkNtQzkyeHFYY2lfV1RQVlM3OHotTG5n?oc=5",
+    "post": "I just read that the first in-body CRISPR treatment is expected to be approved soon. As a B.Tech Biotechnology student at LPU, seeing this kind of progress in our field is truly inspiring.\n\nMy interest in healthcare AI led me to build MediScan AI, an app for cancer detection. During my recent data analyst trainee internship, I learned how much data matters in medical breakthroughs. Seeing gene editing move toward clinical reality makes me realize how vital these technologies are for patients.\n\n→ CRISPR is evolving from lab research to real-world medical treatments.\n→ Data analysis is becoming essential for verifying complex biotech results.\n→ Healthcare technology is moving faster than many of us expected.\n\nMy takeaway is that technology and biology are merging in ways that will change how we approach chronic diseases. It is an exciting time to be studying biotech.\n\nWhat are your thoughts on the future of gene editing in healthcare?\n\nSource: New Scientist\n\n#Biotechnology #CRISPR #HealthcareAI #LPU #MedTech",
+    "image": "images/2026-12-30.png",
+    "linkedin_url": "",
+    "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
   }
 ]
