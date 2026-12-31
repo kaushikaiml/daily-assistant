@@ -1210,5 +1210,17 @@
     "image": "images/2026-12-30.png",
     "linkedin_url": "",
     "reason": "LinkedIn token expired or invalid. Generate a new token and update the LI_TOKEN secret."
+  },
+  {
+    "date": "2026-12-31",
+    "time": "13:42",
+    "topic": "Technology",
+    "status": "skipped",
+    "title": "Semiconductor and AI Revolution",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2RzJwZ2V0b0lyVFc2UnNHUmdjLTJEVmFTNllJVGQwNHM2X3pHMUhjME8zX1FzZU5UV0hrY1lSVndib2YzVkxpVU54RjhKN25NaTdyNjBaYS1IbDU5cmFIZk1PZm9XejNTVjFtbWpDemZqUXp1MFl3?oc=5",
+    "post": "",
+    "image": "",
+    "linkedin_url": "",
+    "reason": "Fact-check failed: The source text does not mention the author, their background as a B.Tech Biotechnology student at LPU, their interest in healthcare AI, the MediScan AI app, or their internship history."
   }
 ]
