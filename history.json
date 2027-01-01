@@ -1222,5 +1222,17 @@
     "image": "",
     "linkedin_url": "",
     "reason": "Fact-check failed: The source text does not mention the author, their background as a B.Tech Biotechnology student at LPU, their interest in healthcare AI, the MediScan AI app, or their internship history."
+  },
+  {
+    "date": "2027-01-01",
+    "time": "14:10",
+    "topic": "Recent discoveries in biology",
+    "status": "skipped",
+    "title": "Trillion-Dollar AI Giant Anthropic Bets Big on Biology: Is AI/ML the Next Big Career for Biologists?",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4WEZNWUZlbTNwcW11Yk55ZTRmQnp3eTRRNXc2NGx0SnJudEh5S2ZtNEVYRDhkWmNWTFlHRlFZTVJpNWdzeWJOVTRlNzhFdXdyMFRMNHZYekhpWjJvcFVNdnlHcDd4M0lRMHZLblhaNjc?oc=5",
+    "post": "",
+    "image": "",
+    "linkedin_url": "",
+    "reason": "Fact-check failed: The source text does not identify Anthropic as a 'Trillion-Dollar' company.; The source text does not contain information regarding the author's background, name, education at LPU, or specific projects like MediScan AI."
   }
 ]
